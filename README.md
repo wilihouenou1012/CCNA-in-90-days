@@ -1,20 +1,15 @@
-# CCNA-in-90-days
-# Hi, I'm Will (Kuassi Houenou)
+# CCNA in 90 Days: Lab Journal
 
-**Network and IT support technician in Dallas, TX, working toward the CCNA**
+Hands-on labs, troubleshooting tickets and daily notes by Will (Kuassi) Houenou on the way to the CCNA 200-301 v2.0.
 
-I have 5+ years across field technician work, helpdesk and Level 2–3 support, identity and access management, and shift-based operations.
+**December 28, 2026 to March 27, 2027**
 
-## What I bring
-- Fiber testing, copper cabling, rack and stack, device staging
-- ServiceNow / ITSM, SLA discipline, troubleshooting and documentation
-- Hands-on practice on a home Cisco lab
+| Phase | Weeks | Status |
+| --- | --- | --- |
+| Foundations and addressing | 1–3 | In progress |
+| Switching and first routes | 4–6 | Not started |
+| Routing, services, security | 7–10 | Not started |
+| Operations, capstone, exam | 11–13 | Not started |
 
-## Education and certifications
-- Bachelor's Degree in IT
-- AWS Certified Cloud Practitioner
-- Agile Software Development foundational credential
-- CCNA 200-301 v2.0: in progress (target: March 2027)
-
-## Current project
-[My 90-day CCNA lab journal](https://github.com/USERNAME/ccna-90-day-lab)
+## Tools
+Cisco Packet Tracer, home Cisco router and switches, GNS3, Cisco Modeling Labs Free

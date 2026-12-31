@@ -20,7 +20,6 @@ SW1#
 
 ## Screenshot
 
-<img width="1392" height="1412" alt="image" src="https://github.com/user-attachments/assets/af4b4135-e9ea-4be4-b459-b97f3fb9bc90" />
 <img width="1376" height="1320" alt="image" src="https://github.com/user-attachments/assets/69ab1cf2-a8c2-4aeb-a23a-8ad444d49298" />
 
 <img width="686" height="115" alt="Lab 01 screenshot" src="https://github.com/user-attachments/assets/d7d6aa89-3466-4b2f-b9a1-c97d14489bae" />

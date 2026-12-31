@@ -4,9 +4,9 @@
 With VLAN 1 shut down, PC0 will ping PC1. SSH will not work, because it connects to the switch's VLAN 1 address.
 
 ## Test result
-- PC0 to PC1 ping with VLAN 1 shut down:
-- SSH with VLAN 1 shut down:
-- SSH after `no shutdown`:
+- PC0 to PC1 ping with VLAN 1 shut down: ping was successful
+- SSH with VLAN 1 shut down: Connection timed out; remote host not responding
+- SSH after `no shutdown`: connection was successful
 
 ## show ip ssh
 ```
